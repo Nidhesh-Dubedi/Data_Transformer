@@ -1,6 +1,6 @@
 <div align="center">
  
-# 🔄 TransformDB
+# 🚀 TransformDB
  
 ### SQL Joins, Subqueries, Functions & Window Functions Practice Project
  
